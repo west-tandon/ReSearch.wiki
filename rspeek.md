@@ -21,3 +21,11 @@ optional arguments:
 ```
 
 # Formats
+
+### s|S
+
+UTF-8 decoded, new line as delimiter. Case-insensitive.
+
+### d|D
+
+IEEE 754 double precision format. `d` for little-endian, `D` for big-endian.
