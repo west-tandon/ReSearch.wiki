@@ -29,3 +29,7 @@ UTF-8 decoded, new line as delimiter. Case-insensitive.
 ### d|D
 
 IEEE 754 double precision format. `d` for little-endian, `D` for big-endian.
+
+### v|V
+
+[Variable byte encoding](http://nlp.stanford.edu/IR-book/html/htmledition/variable-byte-codes-1.html). Case-insensitive.
