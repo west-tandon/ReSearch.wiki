@@ -9,7 +9,7 @@ Aside from being a Python package, ReSearch can be installed as a standalone set
 To use ReSearch in your project, use your instance of **Python 3** to execute `setup.py`:
 
 ```shell
-python setup.py install
+python setup.py install [--user]
 ```
 
 ## Standalone
