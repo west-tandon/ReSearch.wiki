@@ -27,4 +27,5 @@ The files will be in `/opt/research` and the executable scripts will be copied t
 
 Below, we present the list of the available command-line tools in the package:
 * [`rspeek`](https://github.com/west-tandon/ReSearch/wiki/rspeek),
+* [`rsreadd`](https://github.com/west-tandon/ReSearch/wiki/rsreadd),
 * `rsflip`.
