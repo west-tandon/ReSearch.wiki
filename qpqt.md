@@ -4,8 +4,8 @@ Query a parquet file.
 
 ```shell
 qpqt [-h] [--columns COLUMNS [COLUMNS ...]]
-               [--where WHERE [WHERE ...]]
-               input
+          [--where WHERE [WHERE ...]]
+          input
 
 Retrieve data from parquet file
 
