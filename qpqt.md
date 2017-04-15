@@ -1,4 +1,4 @@
-Query parquet file.
+Query a parquet file.
 
 # Usage
 
