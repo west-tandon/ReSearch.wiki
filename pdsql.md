@@ -44,10 +44,24 @@ Use the following format: `column=type`, where `type` is a type available in [Nu
 
 ## Examples
 
-The default file format is parquet.
 ```
-# Select a single user form a parquet format
+# Select a single user form a parquet file (parquet is default)
 pdsql users.parquet \
-    -q "select * from df where id = 1"
+    -q "select * from df where id = 1" \
     -o user1.parquet
+```
+```
+# Select a single user form a CSV file and write to another CSV
+pdsql users.csv \
+    -q "select * from df where id = 1" \
+    -o user1.csv \
+    -f csv \
+    -F csv
+```
+```
+# Join two files and redefine id column
+pdsql users.parquet login_data.parquet \
+    -q "select id, name, login_time, success from df0 join df1 using (id)" \
+    -o login_and_user_data.parquet
+    -d id=int32, success=int8
 ```
